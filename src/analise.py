@@ -96,3 +96,4 @@ top_clientes = (
 
 print("\nTop Clientes:")
 print(top_clientes)
+print("\nAnálise Top 10 por Categoria:")
